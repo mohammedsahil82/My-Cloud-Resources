@@ -1,4 +1,3 @@
-aws region: East_2
-{
+aws region: Eas
   Set unit+2
 }
